@@ -1,0 +1,733 @@
+[
+  {
+    "disease": "Common Cold",
+    "description": "A mild viral infection of the upper respiratory tract affecting the nose and throat.",
+    "precautions": [
+      "Get adequate rest and stay well hydrated with warm fluids.",
+      "Use saline nasal sprays or steam inhalation to relieve congestion.",
+      "Wash hands frequently to prevent spreading the virus.",
+      "Consult a doctor if fever persists beyond 3 days or breathing worsens."
+    ],
+    "specialist": "General Physician",
+    "urgency": "Low",
+    "core_symptoms": [
+      "runny_nose",
+      "nasal_congestion",
+      "sneezing",
+      "sore_throat"
+    ],
+    "secondary_symptoms": [
+      "cough",
+      "fatigue",
+      "headache",
+      "watery_eyes",
+      "fever"
+    ]
+  },
+  {
+    "disease": "Influenza (Flu)",
+    "description": "An acute viral respiratory illness that causes sudden systemic symptoms and body aches.",
+    "precautions": [
+      "Rest at home and drink plenty of water or electrolyte fluids.",
+      "Monitor temperature and seek care if high fever does not subside.",
+      "Avoid close contact with others while symptomatic.",
+      "Seek urgent medical attention if shortness of breath or chest pain develops."
+    ],
+    "specialist": "General Physician",
+    "urgency": "Moderate",
+    "core_symptoms": [
+      "high_fever",
+      "chills",
+      "muscle_aches",
+      "fatigue",
+      "cough"
+    ],
+    "secondary_symptoms": [
+      "headache",
+      "sore_throat",
+      "runny_nose",
+      "loss_of_appetite",
+      "weakness"
+    ]
+  },
+  {
+    "disease": "COVID-19",
+    "description": "A contagious respiratory illness caused by the SARS-CoV-2 coronavirus.",
+    "precautions": [
+      "Isolate from others and get tested to confirm infection.",
+      "Monitor blood oxygen saturation if shortness of breath occurs.",
+      "Stay hydrated and rest while recovering.",
+      "Seek immediate emergency care for persistent chest pain or breathing difficulty."
+    ],
+    "specialist": "General Physician / Pulmonologist",
+    "urgency": "Moderate",
+    "core_symptoms": [
+      "fever",
+      "dry_cough",
+      "loss_of_smell_taste",
+      "fatigue"
+    ],
+    "secondary_symptoms": [
+      "shortness_of_breath",
+      "sore_throat",
+      "headache",
+      "muscle_aches",
+      "diarrhea"
+    ]
+  },
+  {
+    "disease": "Bronchial Asthma",
+    "description": "A chronic inflammatory condition of the airways causing reversible airflow obstruction and bronchospasm.",
+    "precautions": [
+      "Avoid known triggers such as smoke, dust, pollen, and cold air.",
+      "Keep prescribed rescue and controller inhalers accessible at all times.",
+      "Follow a written asthma action plan provided by your physician.",
+      "Seek urgent care if wheezing worsens rapidly or speaking becomes difficult."
+    ],
+    "specialist": "Pulmonologist",
+    "urgency": "Moderate",
+    "core_symptoms": [
+      "wheezing",
+      "shortness_of_breath",
+      "chest_tightness",
+      "dry_cough"
+    ],
+    "secondary_symptoms": [
+      "fatigue",
+      "insomnia",
+      "rapid_heartbeat"
+    ]
+  },
+  {
+    "disease": "Pneumonia",
+    "description": "An infection that inflames air sacs in one or both lungs, which may fill with fluid.",
+    "precautions": [
+      "Seek prompt medical evaluation for chest imaging and appropriate therapy.",
+      "Complete the full course of any prescribed antibiotics or antivirals.",
+      "Rest and maintain adequate fluid intake.",
+      "Go to emergency care immediately if breathing becomes severely labored or lips turn bluish."
+    ],
+    "specialist": "Pulmonologist",
+    "urgency": "High",
+    "core_symptoms": [
+      "high_fever",
+      "productive_cough",
+      "shortness_of_breath",
+      "chest_pain"
+    ],
+    "secondary_symptoms": [
+      "chills",
+      "fatigue",
+      "sweating",
+      "rapid_heartbeat",
+      "confusion"
+    ]
+  },
+  {
+    "disease": "Tuberculosis",
+    "description": "A serious bacterial infection primarily affecting the lungs, characterized by prolonged cough and systemic symptoms.",
+    "precautions": [
+      "Undergo diagnostic sputum testing and chest X-ray promptly.",
+      "Strictly complete the entire prescribed multi-month medication regimen.",
+      "Wear a mask and ensure good ventilation around others until non-infectious.",
+      "Eat a nutrient-rich diet to support recovery."
+    ],
+    "specialist": "Pulmonologist / Infectious Disease Specialist",
+    "urgency": "High",
+    "core_symptoms": [
+      "productive_cough",
+      "night_sweats",
+      "weight_loss",
+      "fever"
+    ],
+    "secondary_symptoms": [
+      "fatigue",
+      "loss_of_appetite",
+      "chest_pain",
+      "chills"
+    ]
+  },
+  {
+    "disease": "Allergic Rhinitis",
+    "description": "An allergic reaction causing inflammation of the nasal passages after exposure to allergens like pollen or dust.",
+    "precautions": [
+      "Identify and minimize exposure to triggers such as pollen, pet dander, or dust mites.",
+      "Use HEPA air filters and keep windows closed during high-pollen seasons.",
+      "Rinse nasal passages with sterile saline solution.",
+      "Discuss antihistamines or nasal corticosteroids with a healthcare provider."
+    ],
+    "specialist": "Allergist / ENT Specialist",
+    "urgency": "Low",
+    "core_symptoms": [
+      "sneezing",
+      "itchy_eyes",
+      "watery_eyes",
+      "runny_nose"
+    ],
+    "secondary_symptoms": [
+      "nasal_congestion",
+      "sinus_pressure",
+      "sore_throat",
+      "fatigue"
+    ]
+  },
+  {
+    "disease": "Acute Sinusitis",
+    "description": "Inflammation and swelling of the paranasal sinuses, often following a viral upper respiratory infection.",
+    "precautions": [
+      "Apply warm compresses over the forehead and cheeks to ease facial pressure.",
+      "Use steam inhalation and stay hydrated to thin mucus.",
+      "Avoid cigarette smoke and dry indoor air.",
+      "Consult a doctor if symptoms last more than 10 days or worsen after initial improvement."
+    ],
+    "specialist": "ENT Specialist",
+    "urgency": "Low",
+    "core_symptoms": [
+      "sinus_pressure",
+      "nasal_congestion",
+      "headache",
+      "runny_nose"
+    ],
+    "secondary_symptoms": [
+      "fever",
+      "sore_throat",
+      "cough",
+      "fatigue",
+      "ear_pain"
+    ]
+  },
+  {
+    "disease": "Gastroenteritis",
+    "description": "Inflammation of the stomach and intestines, typically caused by viral or bacterial infection.",
+    "precautions": [
+      "Rehydrate steadily using oral rehydration solution (ORS) in small sips.",
+      "Follow a bland diet (bananas, rice, toast) once vomiting subsides.",
+      "Practice strict handwashing and food hygiene.",
+      "Seek medical care if unable to keep fluids down, or if blood appears in stool."
+    ],
+    "specialist": "General Physician / Gastroenterologist",
+    "urgency": "Moderate",
+    "core_symptoms": [
+      "diarrhea",
+      "nausea",
+      "vomiting",
+      "abdominal_pain"
+    ],
+    "secondary_symptoms": [
+      "fever",
+      "dehydration",
+      "loss_of_appetite",
+      "weakness",
+      "chills"
+    ]
+  },
+  {
+    "disease": "GERD (Acid Reflux)",
+    "description": "A chronic digestive condition in which stomach acid frequently flows back into the esophagus.",
+    "precautions": [
+      "Eat smaller meals and avoid lying down within 2 to 3 hours after eating.",
+      "Limit trigger foods such as spicy dishes, caffeine, chocolate, and fatty meals.",
+      "Elevate the head of your bed slightly during sleep.",
+      "Consult a physician if swallowing becomes painful or symptoms persist."
+    ],
+    "specialist": "Gastroenterologist",
+    "urgency": "Low",
+    "core_symptoms": [
+      "heartburn",
+      "acid_regurgitation",
+      "bloating",
+      "upper_abdominal_pain"
+    ],
+    "secondary_symptoms": [
+      "sore_throat",
+      "hoarseness",
+      "dry_cough",
+      "nausea",
+      "chest_pain"
+    ]
+  },
+  {
+    "disease": "Peptic Ulcer Disease",
+    "description": "Sores developing on the inner lining of the stomach or upper small intestine.",
+    "precautions": [
+      "Avoid NSAID pain relievers unless specifically directed by a doctor.",
+      "Avoid alcohol, smoking, and irritating acidic or spicy foods.",
+      "Seek testing for H. pylori infection if recommended by your doctor.",
+      "Seek urgent care if experiencing dark tarry stools or severe sudden abdominal pain."
+    ],
+    "specialist": "Gastroenterologist",
+    "urgency": "Moderate",
+    "core_symptoms": [
+      "upper_abdominal_pain",
+      "heartburn",
+      "nausea",
+      "bloating"
+    ],
+    "secondary_symptoms": [
+      "loss_of_appetite",
+      "vomiting",
+      "weight_loss",
+      "blood_in_stool"
+    ]
+  },
+  {
+    "disease": "Appendicitis",
+    "description": "Acute inflammation of the appendix requiring prompt surgical evaluation.",
+    "precautions": [
+      "Seek emergency medical evaluation immediately\u2014do not delay care.",
+      "Do not take laxatives or apply heat packs to the abdomen.",
+      "Avoid eating or drinking until evaluated by a clinician.",
+      "Watch for worsening pain, high fever, or rigid abdomen."
+    ],
+    "specialist": "General Surgeon / Emergency Care",
+    "urgency": "High",
+    "core_symptoms": [
+      "lower_right_abdominal_pain",
+      "nausea",
+      "vomiting",
+      "fever"
+    ],
+    "secondary_symptoms": [
+      "loss_of_appetite",
+      "abdominal_pain",
+      "constipation",
+      "bloating"
+    ]
+  },
+  {
+    "disease": "Hepatitis",
+    "description": "Inflammation of the liver, commonly caused by viral infection, toxins, or metabolic stress.",
+    "precautions": [
+      "Seek prompt blood tests for liver function and viral hepatitis screening.",
+      "Completely avoid alcohol and unnecessary over-the-counter medications.",
+      "Get adequate rest and eat balanced, easily digestible meals.",
+      "Follow medical guidance on preventing transmission and vaccination."
+    ],
+    "specialist": "Hepatologist / Gastroenterologist",
+    "urgency": "High",
+    "core_symptoms": [
+      "yellowing_skin_eyes",
+      "dark_urine",
+      "fatigue",
+      "upper_abdominal_pain"
+    ],
+    "secondary_symptoms": [
+      "nausea",
+      "vomiting",
+      "loss_of_appetite",
+      "fever",
+      "joint_pain"
+    ]
+  },
+  {
+    "disease": "Urinary Tract Infection (UTI)",
+    "description": "A bacterial infection affecting any part of the urinary system, most often the bladder.",
+    "precautions": [
+      "Drink plenty of water to help flush bacteria from the urinary tract.",
+      "Consult a doctor for urinalysis and targeted antibiotic therapy.",
+      "Do not hold urine for prolonged periods.",
+      "Seek urgent care if fever, chills, or flank/back pain develop (possible kidney involvement)."
+    ],
+    "specialist": "General Physician / Urologist",
+    "urgency": "Moderate",
+    "core_symptoms": [
+      "painful_urination",
+      "frequent_urination",
+      "cloudy_urine"
+    ],
+    "secondary_symptoms": [
+      "lower_back_pain",
+      "fever",
+      "abdominal_pain",
+      "blood_in_urine",
+      "chills"
+    ]
+  },
+  {
+    "disease": "Kidney Stones",
+    "description": "Hard mineral and salt deposits that form inside the kidneys and cause intense flank pain when passing.",
+    "precautions": [
+      "Maintain strong hydration unless fluid-restricted by a doctor.",
+      "Seek medical imaging and pain management evaluation.",
+      "Reduce excess sodium and oxalate-rich foods per medical advice.",
+      "Seek emergency care if fever, chills, or inability to pass urine occurs."
+    ],
+    "specialist": "Urologist",
+    "urgency": "High",
+    "core_symptoms": [
+      "lower_back_pain",
+      "blood_in_urine",
+      "painful_urination",
+      "nausea"
+    ],
+    "secondary_symptoms": [
+      "vomiting",
+      "frequent_urination",
+      "abdominal_pain",
+      "fever",
+      "sweating"
+    ]
+  },
+  {
+    "disease": "Migraine",
+    "description": "A neurological condition characterized by intense recurring headaches, often one-sided with sensory sensitivity.",
+    "precautions": [
+      "Rest in a quiet, darkened room during an episode.",
+      "Keep a headache diary to identify food, sleep, or stress triggers.",
+      "Stay hydrated and maintain consistent sleep schedules.",
+      "Consult a doctor if headaches change suddenly or occur with neurological deficits."
+    ],
+    "specialist": "Neurologist",
+    "urgency": "Moderate",
+    "core_symptoms": [
+      "throbbing_headache",
+      "sensitivity_to_light",
+      "nausea",
+      "blurred_vision"
+    ],
+    "secondary_symptoms": [
+      "vomiting",
+      "dizziness",
+      "fatigue",
+      "neck_stiffness"
+    ]
+  },
+  {
+    "disease": "Meningitis",
+    "description": "Serious inflammation of the protective membranes covering the brain and spinal cord.",
+    "precautions": [
+      "Seek emergency medical attention immediately\u2014this is a medical emergency.",
+      "Do not wait for symptoms to worsen before going to an emergency department.",
+      "Keep vaccinations up to date for preventable bacterial meningitis.",
+      "Notify close contacts if diagnosed with contagious bacterial meningitis."
+    ],
+    "specialist": "Emergency Care / Neurologist",
+    "urgency": "High",
+    "core_symptoms": [
+      "high_fever",
+      "neck_stiffness",
+      "headache",
+      "confusion"
+    ],
+    "secondary_symptoms": [
+      "sensitivity_to_light",
+      "nausea",
+      "vomiting",
+      "skin_rash",
+      "chills"
+    ]
+  },
+  {
+    "disease": "Hypertension",
+    "description": "Persistently elevated blood pressure in the arteries, often asymptomatic until severe.",
+    "precautions": [
+      "Monitor blood pressure regularly with a calibrated cuff.",
+      "Reduce dietary sodium, engage in regular exercise, and manage stress.",
+      "Take prescribed antihypertensive medications consistently without skipping doses.",
+      "Seek emergency care if blood pressure is critically high with chest pain or vision loss."
+    ],
+    "specialist": "Cardiologist / General Physician",
+    "urgency": "Moderate",
+    "core_symptoms": [
+      "headache",
+      "dizziness",
+      "blurred_vision",
+      "palpitations"
+    ],
+    "secondary_symptoms": [
+      "chest_pain",
+      "shortness_of_breath",
+      "fatigue",
+      "sweating"
+    ]
+  },
+  {
+    "disease": "Coronary Heart Risk / Angina",
+    "description": "Reduced blood flow to the heart muscle causing chest discomfort and exertion-related symptoms.",
+    "precautions": [
+      "Seek immediate medical evaluation for any new, worsening, or resting chest pain.",
+      "Avoid strenuous exertion until cleared by a cardiologist.",
+      "Manage cholesterol, blood pressure, blood sugar, and avoid tobacco.",
+      "Call emergency services immediately if chest pain radiates to arm, jaw, or back."
+    ],
+    "specialist": "Cardiologist / Emergency Care",
+    "urgency": "High",
+    "core_symptoms": [
+      "chest_pain",
+      "shortness_of_breath",
+      "sweating",
+      "palpitations"
+    ],
+    "secondary_symptoms": [
+      "dizziness",
+      "fatigue",
+      "nausea",
+      "rapid_heartbeat",
+      "weakness"
+    ]
+  },
+  {
+    "disease": "Type 2 Diabetes",
+    "description": "A chronic metabolic condition affecting how the body regulates and processes blood glucose.",
+    "precautions": [
+      "Get fasting blood glucose and HbA1c testing from a healthcare provider.",
+      "Adopt a balanced, low-glycemic diet and regular physical activity.",
+      "Monitor feet and skin for slow-healing cuts or numbness.",
+      "Adhere to prescribed glucose-lowering medications and regular checkups."
+    ],
+    "specialist": "Endocrinologist",
+    "urgency": "Moderate",
+    "core_symptoms": [
+      "excessive_thirst",
+      "frequent_urination",
+      "fatigue",
+      "blurred_vision"
+    ],
+    "secondary_symptoms": [
+      "weight_loss",
+      "numbness_tingling",
+      "weakness",
+      "dry_skin"
+    ]
+  },
+  {
+    "disease": "Hypothyroidism",
+    "description": "A condition in which the thyroid gland does not produce enough thyroid hormones, slowing metabolism.",
+    "precautions": [
+      "Request a TSH and free T4 blood panel from your physician.",
+      "Take prescribed thyroid hormone replacement consistently on an empty stomach.",
+      "Monitor energy levels and schedule follow-up lab checks.",
+      "Maintain a balanced diet with adequate iodine and fiber."
+    ],
+    "specialist": "Endocrinologist",
+    "urgency": "Low",
+    "core_symptoms": [
+      "weight_gain",
+      "fatigue",
+      "cold_hands_feet",
+      "dry_skin"
+    ],
+    "secondary_symptoms": [
+      "constipation",
+      "muscle_aches",
+      "memory_difficulty",
+      "joint_stiffness"
+    ]
+  },
+  {
+    "disease": "Hyperthyroidism",
+    "description": "Overactivity of the thyroid gland leading to excess thyroid hormone and accelerated metabolism.",
+    "precautions": [
+      "Seek thyroid blood tests (TSH, T3, T4) for accurate diagnosis.",
+      "Limit excessive caffeine and stimulants that worsen palpitations.",
+      "Follow specialist guidance on antithyroid medications or definitive care.",
+      "Seek urgent care for extremely rapid heart rate or high fever."
+    ],
+    "specialist": "Endocrinologist",
+    "urgency": "Moderate",
+    "core_symptoms": [
+      "weight_loss",
+      "rapid_heartbeat",
+      "sweating",
+      "tremors"
+    ],
+    "secondary_symptoms": [
+      "palpitations",
+      "insomnia",
+      "fatigue",
+      "frequent_urination",
+      "weakness"
+    ]
+  },
+  {
+    "disease": "Anemia",
+    "description": "A condition marked by insufficient healthy red blood cells or hemoglobin to carry adequate oxygen.",
+    "precautions": [
+      "Get a complete blood count (CBC) and iron/vitamin B12 panel.",
+      "Include iron-rich and vitamin C-rich foods in your diet as advised.",
+      "Do not self-dose high-strength iron supplements without testing.",
+      "Seek prompt evaluation if accompanied by fainting or chest pain."
+    ],
+    "specialist": "General Physician / Hematologist",
+    "urgency": "Moderate",
+    "core_symptoms": [
+      "fatigue",
+      "weakness",
+      "dizziness",
+      "cold_hands_feet"
+    ],
+    "secondary_symptoms": [
+      "shortness_of_breath",
+      "headache",
+      "palpitations",
+      "lightheadedness"
+    ]
+  },
+  {
+    "disease": "Dengue Fever",
+    "description": "A mosquito-borne viral infection causing high fever, severe body aches, and potential platelet drop.",
+    "precautions": [
+      "Seek medical evaluation for blood platelet and hematocrit monitoring.",
+      "Use acetaminophen/paracetamol only as advised; avoid aspirin or ibuprofen.",
+      "Stay aggressively hydrated with water and oral rehydration fluids.",
+      "Seek emergency care immediately for severe abdominal pain, persistent vomiting, or bleeding."
+    ],
+    "specialist": "General Physician / Infectious Disease Specialist",
+    "urgency": "High",
+    "core_symptoms": [
+      "high_fever",
+      "throbbing_headache",
+      "joint_pain",
+      "muscle_aches",
+      "skin_rash"
+    ],
+    "secondary_symptoms": [
+      "nausea",
+      "vomiting",
+      "bruising_easily",
+      "fatigue",
+      "loss_of_appetite"
+    ]
+  },
+  {
+    "disease": "Malaria",
+    "description": "A mosquito-borne parasitic infection characterized by cyclical fever, rigors, and sweating.",
+    "precautions": [
+      "Get a rapid diagnostic test or blood smear promptly\u2014early treatment is critical.",
+      "Complete the full prescribed antimalarial medication course.",
+      "Rest and maintain fluid and electrolyte balance.",
+      "Use mosquito nets and repellents to prevent further bites."
+    ],
+    "specialist": "Infectious Disease Specialist",
+    "urgency": "High",
+    "core_symptoms": [
+      "high_fever",
+      "chills",
+      "sweating",
+      "headache"
+    ],
+    "secondary_symptoms": [
+      "nausea",
+      "vomiting",
+      "muscle_aches",
+      "fatigue",
+      "yellowing_skin_eyes"
+    ]
+  },
+  {
+    "disease": "Typhoid Fever",
+    "description": "A systemic bacterial infection caused by Salmonella Typhi, often spread through contaminated food or water.",
+    "precautions": [
+      "Consult a physician for blood culture testing and appropriate antibiotics.",
+      "Drink only boiled or bottled safe water and eat freshly cooked meals.",
+      "Complete the full antibiotic regimen to prevent relapse.",
+      "Seek urgent care if severe abdominal tenderness or confusion develops."
+    ],
+    "specialist": "General Physician / Infectious Disease Specialist",
+    "urgency": "High",
+    "core_symptoms": [
+      "high_fever",
+      "abdominal_pain",
+      "weakness",
+      "loss_of_appetite"
+    ],
+    "secondary_symptoms": [
+      "headache",
+      "constipation",
+      "diarrhea",
+      "skin_rash",
+      "fatigue"
+    ]
+  },
+  {
+    "disease": "Arthritis",
+    "description": "Inflammation or degeneration of one or more joints, leading to pain, swelling, and reduced mobility.",
+    "precautions": [
+      "Engage in low-impact exercises such as swimming or gentle stretching.",
+      "Apply warm or cold compresses to stiff or swollen joints.",
+      "Maintain a healthy body weight to reduce joint stress.",
+      "Consult a rheumatologist for targeted anti-inflammatory or disease-modifying care."
+    ],
+    "specialist": "Rheumatologist / Orthopedist",
+    "urgency": "Low",
+    "core_symptoms": [
+      "joint_pain",
+      "joint_swelling",
+      "joint_stiffness"
+    ],
+    "secondary_symptoms": [
+      "fatigue",
+      "muscle_aches",
+      "weakness",
+      "lower_back_pain"
+    ]
+  },
+  {
+    "disease": "Allergic Dermatitis / Urticaria",
+    "description": "An allergic skin reaction producing itchy welts, redness, or localized inflammation.",
+    "precautions": [
+      "Identify and avoid suspected triggers such as soaps, foods, or fabrics.",
+      "Apply cool compresses and fragrance-free soothing moisturizers.",
+      "Avoid scratching to prevent secondary skin infection.",
+      "Seek emergency care immediately if lip swelling, throat tightness, or breathing trouble occurs."
+    ],
+    "specialist": "Dermatologist",
+    "urgency": "Low",
+    "core_symptoms": [
+      "itching",
+      "hives",
+      "skin_rash",
+      "red_patches"
+    ],
+    "secondary_symptoms": [
+      "dry_skin",
+      "blisters",
+      "swollen_lymph_nodes"
+    ]
+  },
+  {
+    "disease": "Psoriasis",
+    "description": "An immune-mediated skin condition causing rapid skin cell buildup, redness, and silvery scales.",
+    "precautions": [
+      "Moisturize skin daily using thick, fragrance-free emollients.",
+      "Avoid harsh soaps, skin trauma, and excessive stress.",
+      "Consult a dermatologist for topical or systemic therapies.",
+      "Report any concurrent joint pain or stiffness for psoriatic arthritis screening."
+    ],
+    "specialist": "Dermatologist",
+    "urgency": "Low",
+    "core_symptoms": [
+      "scaly_skin",
+      "red_patches",
+      "dry_skin",
+      "itching"
+    ],
+    "secondary_symptoms": [
+      "joint_pain",
+      "joint_stiffness"
+    ]
+  },
+  {
+    "disease": "Conjunctivitis",
+    "description": "Inflammation of the conjunctiva (outer membrane of the eye) due to infection or allergy.",
+    "precautions": [
+      "Avoid rubbing your eyes and wash hands thoroughly after touching your face.",
+      "Do not share towels, pillowcases, or eye cosmetics.",
+      "Discontinue contact lens wear until symptoms fully resolve.",
+      "See an eye specialist promptly if severe eye pain or vision loss occurs."
+    ],
+    "specialist": "Ophthalmologist",
+    "urgency": "Low",
+    "core_symptoms": [
+      "red_eyes",
+      "itchy_eyes",
+      "watery_eyes",
+      "eye_discharge"
+    ],
+    "secondary_symptoms": [
+      "sensitivity_to_light",
+      "blurred_vision",
+      "runny_nose"
+    ]
+  }
+]
