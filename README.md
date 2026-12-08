@@ -1,6 +1,6 @@
 # MediForest AI — Disease Prediction System (Random Forest)
 
-> 🌐 **Live 3D Web App:** [https://medpredict-ai.kushradadiya.workers.dev](https://medpredict-ai.kushradadiya.workers.dev)
+> 🌐 **Live Web App:** [https://medpredict-ai.kushradadiya.workers.dev](https://medpredict-ai.kushradadiya.workers.dev)
 
 An end-to-end AI/ML **Disease Prediction System** powered by scikit-learn's **Random Forest Classifier** (`RandomForestClassifier`), complete with dataset generation/loading, cross-validated training, a CLI tool, an interactive 3D web interface (`frontend/`), and automated tests.
 
